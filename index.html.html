@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#e6f1e7">
+<title>Alina's English Wrapped 2026</title>
+<style>
+:root{--green:#315b49;--sage:#dcefe1;--mint:#b9d9c5;--pink:#f6dce8;--rose:#df8cac;--muted:#789181}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;font-family:Arial,Helvetica,sans-serif;background:#e8f1e9;color:var(--green)}
+body{display:flex;justify-content:center;align-items:center;padding:0}
+#app{position:relative;width:min(100%,480px);height:100svh;min-height:620px;max-height:900px;overflow:hidden;background:var(--sage);isolation:isolate}
+.slide{display:none;position:absolute;inset:0;padding:48px 25px 35px;flex-direction:column;justify-content:space-between;overflow:auto;scrollbar-width:none}
+.slide::-webkit-scrollbar{display:none}
+.slide.active{display:flex;animation:appear .35s ease}
+@keyframes appear{from{opacity:.35;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.slide:nth-of-type(1){background:linear-gradient(145deg,#dcefe1,#fff0f5 65%,#f8dce9)}
+.slide:nth-of-type(2){background:linear-gradient(145deg,#e1f1e4,#f8dce9)}
+.slide:nth-of-type(3){background:linear-gradient(145deg,#f9e3ed,#fff,#dcefe1)}
+.slide:nth-of-type(4){background:linear-gradient(145deg,#d9ebdf,#f8dce9)}
+.slide:nth-of-type(5){background:linear-gradient(145deg,#fff,#dcefe1 65%,#f5dce9)}
+.slide:nth-of-type(6){background:linear-gradient(145deg,#f8e0eb,#fff,#e0eee2)}
+.slide:nth-of-type(7){background:linear-gradient(145deg,#e1f0e4,#f8dce9)}
+.slide:nth-of-type(8){background:linear-gradient(145deg,#f9e3ed,#fff,#dcefe1)}
+.slide:nth-of-type(9){background:linear-gradient(145deg,#e2f0e4,#f9e2ec)}
+.slide:nth-of-type(10){background:linear-gradient(145deg,#d9ecdf,#f9dce9 60%,#fff)}
+.progress{position:absolute;top:15px;left:15px;right:15px;display:flex;gap:4px;z-index:10}
+.bar{height:3px;flex:1;background:#ffffffb8;border-radius:8px;overflow:hidden}
+.bar span{display:block;height:100%;background:#608b70;width:0}
+.bar.done span{width:100%}.bar.current span{width:100%;animation:fill 8s linear}
+@keyframes fill{from{width:0}to{width:100%}}
+.eyebrow{font-size:10px;letter-spacing:2.6px;color:#64836e;font-weight:800}
+.big{font-size:clamp(72px,20vw,105px);line-height:.95;font-weight:900;letter-spacing:-5px;color:var(--rose)}
+.headline{font-size:clamp(34px,9vw,49px);font-weight:900;line-height:1.04;letter-spacing:-1.5px;color:var(--green)}
+.sub{font-size:15px;line-height:1.5;color:#547362}
+.translation{font-size:12px;line-height:1.45;color:#789181;margin-top:3px}
+.glass{background:#ffffffb8;border:1px solid #fff;border-radius:17px;padding:14px;color:#365e49;box-shadow:0 5px 20px #719d7a15}
+.topic{padding:10px 12px;border-radius:13px;background:#ffffffc9;border:1px solid #fff;font-size:14px;font-weight:800;color:#41684f}
+.topic small{display:block;font-size:11px;font-weight:400;color:#819788;margin-top:3px}
+.tag{border:1px solid #c5ddca;background:#ffffffb0;border-radius:30px;padding:8px 13px;font-size:12px;display:inline-block;color:#50775b}
+.bottom{display:flex;justify-content:space-between;font-size:10px;letter-spacing:1px;color:#789181;position:relative;z-index:2;margin-top:20px}
+.content{position:relative;z-index:1;margin-top:16px}
+.snow{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1}
+.flake{position:absolute;color:white;animation:fall linear infinite;opacity:.85;text-shadow:0 1px 5px #a5c9b0}
+@keyframes fall{from{transform:translateY(-25px)}to{transform:translateY(105vh) rotate(180deg)}}
+.nav{position:absolute;inset:35px 0 25px;display:flex;z-index:8;pointer-events:none}
+.nav button{width:50%;border:0;background:transparent;pointer-events:auto;cursor:pointer}
+.nav button:focus-visible{outline:2px solid #608b70;outline-offset:-5px}
+.hint{position:absolute;bottom:8px;left:0;right:0;text-align:center;z-index:9;font-size:9px;color:#789181;pointer-events:none;letter-spacing:.5px}
+.counter{font-variant-numeric:tabular-nums}
+.letter{font-size:13px;line-height:1.65;color:#486b55}
+@media(min-width:520px){body{padding:18px}#app{height:min(850px,94svh);border-radius:24px;box-shadow:0 15px 55px #78918133}}
+@media(max-height:700px){.slide{padding-top:40px;padding-bottom:25px}.content{margin-top:5px}.headline{font-size:clamp(30px,8vw,42px)}.topic{padding:7px 10px}.glass{padding:11px}}
+</style>
+</head>
+<body>
+<main id="app" aria-label="Alina's English Wrapped 2026">
+<div class="progress" id="progress" aria-hidden="true"></div>
+<div class="snow" id="snow"></div>
+<section class="slide active">
+ <div class="content" style="margin-top:40px"><div class="eyebrow">YOUR ENGLISH YEAR · 2026</div><div style="font-size:58px;margin:45px 0 25px">🎀 ❄️</div><div class="headline" style="font-size:54px">ALINA'S<br>ENGLISH<br><span style="color:#df8cac">WRAPPED.</span></div><p class="sub" style="margin-top:22px">One year. So many new words.<br>One amazing journey.</p><p class="translation">Один год. Столько новых слов.<br>Одно удивительное путешествие.</p></div><div class="bottom"><span>❄ 2026 RECAP</span><span>LET'S GO →</span></div>
+</section>
+<section class="slide">
+ <div class="content"><div class="eyebrow">01 / TIME WELL SPENT</div><div style="font-size:50px;margin:45px 0 20px">⏳</div><div class="big counter" data-value="27">0</div><div class="headline" style="font-size:35px;margin-top:15px">HOURS OF ENGLISH!</div><p class="translation">ЧАСОВ АНГЛИЙСКОГО!</p><div class="glass" style="margin-top:32px">Every lesson brought you closer to your goals.<p class="translation">Каждый урок приближал тебя к твоим целям.</p></div></div><div class="bottom"><span>SMALL STEPS, BIG PROGRESS</span><span>❄</span></div>
+</section>
+<section class="slide">
+ <div class="content"><div class="eyebrow">02 / HOMEWORK ERA</div><div style="font-size:50px;margin:45px 0 20px">📚</div><div class="big counter" data-value="26">0</div><div class="headline" style="font-size:35px;margin-top:15px">HOMEWORKS DONE!</div><p class="translation">ДОМАШНИХ ЗАДАНИЙ ВЫПОЛНЕНО!</p><div class="glass" style="margin-top:30px">Consistency is your superpower.<p class="translation">Твоё главное супероружие — постоянство.</p></div></div><div class="bottom"><span>PROUD OF YOU!</span><span>✨</span></div>
+</section>
+<section class="slide">
+ <div class="content"><div class="eyebrow">03 / YOUR TOPICS OF THE YEAR</div><div class="headline" style="font-size:38px;margin:30px 0">YOUR 2026<br>CHAPTERS.</div><div style="display:flex;flex-direction:column;gap:10px"><div class="topic">01. Nice to meet you<small>Рада познакомиться</small></div><div class="topic">02. Talking my language<small>Говорим на одном языке</small></div><div class="topic">03. Putting your words to work<small>Учимся применять слова на практике</small></div><div class="topic">04. Are you OK?<small>Всё ли у тебя хорошо?</small></div><div class="topic">05. Hugs and Kisses<small>Объятия и поцелуи</small></div></div></div><div class="bottom"><span>FIVE CHAPTERS. ONE JOURNEY.</span><span>📖</span></div>
+</section>
+<section class="slide">
+ <div class="content"><div class="eyebrow">04 / BOOK PROGRESS</div><div style="font-size:52px;margin:42px 0 20px">📘</div><div class="big counter" data-value="5">0</div><div class="headline" style="font-size:38px;margin-top:14px">UNITS COMPLETED!</div><p class="translation">ЮНИТОВ ПРОЙДЕНО!</p><div style="display:flex;gap:6px;margin-top:30px"><span style="height:8px;border-radius:8px;background:#608b70;flex:1"></span><span style="height:8px;border-radius:8px;background:#608b70;flex:1"></span><span style="height:8px;border-radius:8px;background:#608b70;flex:1"></span><span style="height:8px;border-radius:8px;background:#608b70;flex:1"></span><span style="height:8px;border-radius:8px;background:#608b70;flex:1"></span></div><div class="glass" style="margin-top:25px">Five steps forward. Many more to come!<p class="translation">Пять шагов вперёд. И впереди ещё столько интересного!</p></div></div><div class="bottom"><span>KEEP TURNING THE PAGES</span><span>❄</span></div>
+</section>
+<section class="slide">
+ <div class="content" style="text-align:center;margin-top:55px"><div class="eyebrow">05 / YOUR ENGLISH LEVEL</div><div style="font-size:55px;margin:48px 0 20px">🚀</div><div class="big" style="font-size:100px">B1+</div><div class="headline" style="font-size:34px;margin-top:20px">LEVEL UNLOCKED!</div><p class="translation">НОВЫЙ УРОВЕНЬ ОТКРЫТ!</p><div class="glass" style="margin-top:38px;text-align:left">You're becoming a more confident English speaker.<p class="translation">Ты становишься всё более уверенной в общении на английском.</p></div></div><div class="bottom"><span>LEVEL UP!</span><span>⭐</span></div>
+</section>
+<section class="slide">
+ <div class="content"><div class="eyebrow">06 / WORD OF THE YEAR</div><div style="font-size:55px;margin:48px 0 25px">💬</div><div class="headline" style="font-size:58px;color:#df8cac">MAYBE.</div><p class="sub" style="margin-top:16px">Your signature word of 2026.</p><p class="translation">Твоё фирменное слово 2026 года.</p><div class="glass" style="margin-top:40px"><div style="font-size:24px;font-weight:900">Maybe, maybe not...</div><p class="translation">Может быть, а может и нет...</p><p class="sub" style="margin-top:15px">One little word, so many possibilities!</p><p class="translation">Одно маленькое слово — столько возможностей!</p></div></div><div class="bottom"><span>ICONIC WORD ✨</span><span>❄</span></div>
+</section>
+<section class="slide">
+ <div class="content"><div class="eyebrow">07 / THE NEXT CHAPTER</div><div class="headline" style="font-size:40px;margin:28px 0">HELLO,<br>2027!</div><div class="tag">YOUR NEXT GOAL · B2</div><div class="glass" style="margin-top:18px"><b>📖 NEW TEXTBOOK UNITS</b><p class="sub">New vocabulary, real-life situations and more challenging texts.</p><p class="translation">Новые юниты, лексика, жизненные ситуации и более сложные тексты.</p></div><div class="glass" style="margin-top:10px"><b>🎤 SPEAKING & LISTENING</b><p class="sub">More fluent conversations and better understanding of natural English.</p><p class="translation">Более свободное общение и лучшее понимание живой английской речи.</p></div><div class="glass" style="margin-top:10px"><b>🧠 GRAMMAR & VOCABULARY</b><p class="sub">Conditionals, passive voice, reported speech and advanced structures.</p><p class="translation">Условные предложения, пассивный залог, косвенная речь и сложные конструкции.</p></div></div><div class="bottom"><span>THE BEST IS YET TO COME</span><span>🚀</span></div>
+</section>
+<section class="slide">
+ <div class="content"><div class="eyebrow">08 / A LETTER FROM YOUR TEACHER</div><div style="font-size:48px;margin:27px 0">💌</div><div class="headline" style="font-size:34px">ALINA,</div><div class="glass letter" style="margin-top:20px">Я хочу сказать тебе огромное спасибо за этот год! Спасибо за твои старания, интерес к занятиям и каждый маленький шаг вперёд. Мне очень приятно видеть, как ты развиваешься, становишься увереннее и постепенно покоряешь новые вершины английского.<br><br>Пусть в новом году будет ещё больше интересных открытий, смелых ответов, красивых фраз и моментов, когда ты сама удивляешься тому, сколько уже умеешь. Не бойся ошибаться — именно так мы учимся и растём.<br><br>Я верю в твой потенциал и очень жду наших новых достижений в 2027 году. Пусть B2 станет нашей следующей большой победой!<br><br>С теплом, твой преподаватель ❤️</div></div><div class="bottom"><span>THANK YOU FOR THIS YEAR</span><span>❤️</span></div>
+</section>
+<section class="slide">
+ <div class="content" style="text-align:center;margin-top:75px"><div style="font-size:72px;margin-bottom:32px">🎄🎀❄️</div><div class="eyebrow">NEW YEAR · NEW DREAMS</div><div class="headline" style="font-size:49px;color:#df8cac;margin:38px 0">HAPPY<br>NEW YEAR,</div><div class="headline" style="font-size:57px">ALINA!</div><p class="sub" style="margin-top:30px">May 2027 be full of magic, happiness and new achievements!</p><p class="translation">Пусть 2027 год будет полон волшебства, счастья и новых достижений!</p><div style="font-size:40px;margin-top:35px">🎁 ⭐ 🤍</div></div><div class="bottom"><span>SEE YOU IN 2027!</span><span>♥</span></div>
+</section>
+<div class="nav"><button id="prev" aria-label="Предыдущая карточка"></button><button id="next" aria-label="Следующая карточка"></button></div>
+<div class="hint">НАЖИМАЙ СПРАВА ИЛИ СЛЕВА · СВАЙП ДЛЯ ПЕРЕЛИСТЫВАНИЯ</div>
+</main>
+<script>
+(()=>{
+const app=document.getElementById('app');const slides=[...app.querySelectorAll('.slide')];const progress=document.getElementById('progress');let index=0;
+slides.forEach(()=>{const b=document.createElement('div');b.className='bar';b.innerHTML='<span></span>';progress.appendChild(b)});
+const bars=[...progress.children];const snow=document.getElementById('snow');
+for(let i=0;i<24;i++){const f=document.createElement('span');f.className='flake';f.textContent=['❄','✧','·'][i%3];f.style.left=Math.random()*100+'%';f.style.fontSize=8+Math.random()*14+'px';f.style.animationDuration=7+Math.random()*12+'s';f.style.animationDelay=-Math.random()*16+'s';snow.appendChild(f)}
+function show(n){index=Math.max(0,Math.min(slides.length-1,n));slides.forEach((s,i)=>s.classList.toggle('active',i===index));bars.forEach((b,i)=>b.className='bar'+(i<index?' done':i===index?' current':''));slides[index].scrollTop=0;slides[index].querySelectorAll('.counter').forEach(el=>{const value=Number(el.dataset.value);const start=performance.now();el.textContent='0';function tick(now){const p=Math.min(1,(now-start)/1100);el.textContent=Math.floor(value*(1-Math.pow(1-p,3))).toLocaleString('en-US');if(p<1)requestAnimationFrame(tick)}requestAnimationFrame(tick)})}
+document.getElementById('prev').addEventListener('click',()=>show(index-1));document.getElementById('next').addEventListener('click',()=>show(index+1));
+let x=0;app.addEventListener('touchstart',e=>x=e.changedTouches[0].clientX,{passive:true});app.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-x;if(Math.abs(dx)>55)show(index+(dx<0?1:-1))},{passive:true});
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(index+1);if(e.key==='ArrowLeft')show(index-1)});
+show(0);
+})();
+</script>
+</body></html>
